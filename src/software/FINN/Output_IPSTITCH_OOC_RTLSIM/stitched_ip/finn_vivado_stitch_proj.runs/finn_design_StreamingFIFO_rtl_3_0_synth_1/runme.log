@@ -1,0 +1,321 @@
+
+*** Running vivado
+    with args -log finn_design_StreamingFIFO_rtl_3_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source finn_design_StreamingFIFO_rtl_3_0.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 09-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Oct 20 18:33:46 2026
+# Process ID         : 2256
+# Current directory  : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_StreamingFIFO_rtl_3_0_synth_1
+# Command line       : vivado -log finn_design_StreamingFIFO_rtl_3_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source finn_design_StreamingFIFO_rtl_3_0.tcl
+# Log file           : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_StreamingFIFO_rtl_3_0_synth_1/finn_design_StreamingFIFO_rtl_3_0.vds
+# Journal file       : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_StreamingFIFO_rtl_3_0_synth_1/vivado.jou
+# Running On         : finn_dev_edu17z
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 5800H with Radeon Graphics
+# CPU Frequency      : 4054.720 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14481 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 23071 MB
+# Available Virtual  : 8166 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Tue Oct 20 18:33:46 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source finn_design_StreamingFIFO_rtl_3_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn/finn-rtllib/memstream'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_0_okswhrsk'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_1_usvmupyi'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_MVAU_hls_0_sy5xwibu/project_MVAU_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_2_ussisfjc'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_MVAU_rtl_0_yphs7hdv'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_3_7y6l9393'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_ElementwiseMul_hls_0_qjyd50of/project_ElementwiseMul_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_4_2vk5jzyn'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_ElementwiseAdd_hls_0_zw0ys6s3/project_ElementwiseAdd_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_5_01x0fyzn'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/2026.1/data/ip'.
+Command: synth_design -top finn_design_StreamingFIFO_rtl_3_0 -part xc7z010clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2330
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2231.934 ; gain = 511.133 ; free physical = 484 ; free virtual = 3131
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'finn_design_StreamingFIFO_rtl_3_0' [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.gen/sources_1/bd/finn_design/ip/finn_design_StreamingFIFO_rtl_3_0/synth/finn_design_StreamingFIFO_rtl_3_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'StreamingFIFO_rtl_3' [/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_3_7y6l9393/StreamingFIFO_rtl_3.v:32]
+	Parameter COUNT_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'fifo' [/home/edu17z/finn/finn-rtllib/fifo/hdl/fifo.sv:36]
+	Parameter DEPTH bound to: 32'b00000000000000000000000000000010 
+	Parameter DATA_WIDTH bound to: 32'b00000000000000000000000000011000 
+	Parameter RAM_STYLE bound to: auto - type: string 
+WARNING: [Synth 8-11581] system task call 'stop' not supported [/home/edu17z/finn/finn-rtllib/fifo/hdl/fifo.sv:208]
+INFO: [Synth 8-6155] done synthesizing module 'fifo' (0#1) [/home/edu17z/finn/finn-rtllib/fifo/hdl/fifo.sv:36]
+WARNING: [Synth 8-689] width (32) of port connection 'count' does not match port width (3) of module 'fifo' [/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_3_7y6l9393/StreamingFIFO_rtl_3.v:71]
+WARNING: [Synth 8-689] width (32) of port connection 'maxcount' does not match port width (3) of module 'fifo' [/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_3_7y6l9393/StreamingFIFO_rtl_3.v:71]
+INFO: [Synth 8-6155] done synthesizing module 'StreamingFIFO_rtl_3' (0#1) [/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_3_7y6l9393/StreamingFIFO_rtl_3.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'finn_design_StreamingFIFO_rtl_3_0' (0#1) [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.gen/sources_1/bd/finn_design/ip/finn_design_StreamingFIFO_rtl_3_0/synth/finn_design_StreamingFIFO_rtl_3_0.v:53]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2317.902 ; gain = 597.102 ; free physical = 194 ; free virtual = 2837
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2323.840 ; gain = 603.039 ; free physical = 213 ; free virtual = 2761
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2323.840 ; gain = 603.039 ; free physical = 211 ; free virtual = 2759
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2332.746 ; gain = 611.945 ; free physical = 189 ; free virtual = 2742
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    3 Bit       Adders := 3     
++---Registers : 
+	               24 Bit    Registers := 1     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[31] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[30] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[29] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[28] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[27] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[26] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[25] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[24] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[23] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[22] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[21] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[20] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[19] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[18] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[17] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[16] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[15] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[14] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[13] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[12] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[11] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[10] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[9] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[8] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[7] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[6] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[5] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[4] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port count[3] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[31] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[30] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[29] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[28] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[27] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[26] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[25] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[24] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[23] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[22] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[21] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[20] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[19] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[18] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[17] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[16] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[15] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[14] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[13] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[12] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[11] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[10] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[9] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[8] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[7] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[6] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[5] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[4] driven by constant 0
+INFO: [Synth 8-3917] design finn_design_StreamingFIFO_rtl_3_0 has port maxcount[3] driven by constant 0
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2492.684 ; gain = 771.883 ; free physical = 209 ; free virtual = 2056
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2492.684 ; gain = 771.883 ; free physical = 186 ; free virtual = 2031
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2508.699 ; gain = 787.898 ; free physical = 163 ; free virtual = 1992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2692.512 ; gain = 971.711 ; free physical = 172 ; free virtual = 1324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2692.512 ; gain = 971.711 ; free physical = 172 ; free virtual = 1324
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2692.512 ; gain = 971.711 ; free physical = 143 ; free virtual = 1292
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2692.512 ; gain = 971.711 ; free physical = 146 ; free virtual = 1292
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2692.512 ; gain = 971.711 ; free physical = 148 ; free virtual = 1292
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2692.512 ; gain = 971.711 ; free physical = 149 ; free virtual = 1292
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Dynamic Shift Register Report:
++------------+-----------------+--------+------------+--------+---------+--------+--------+--------+
+|Module Name | RTL Name        | Length | Data Width | SRL16E | SRLC32E | Mux F7 | Mux F8 | Mux F9 | 
++------------+-----------------+--------+------------+--------+---------+--------+--------+--------+
+|dsrl        | genSRL.A_reg[3] | 24     | 24         | 24     | 0       | 0      | 0      | 0      | 
++------------+-----------------+--------+------------+--------+---------+--------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |LUT1   |     1|
+|2     |LUT2   |     4|
+|3     |LUT3   |     1|
+|4     |LUT4   |     1|
+|5     |LUT5   |     1|
+|6     |LUT6   |     9|
+|7     |SRL16E |    24|
+|8     |FDRE   |    32|
+|9     |FDSE   |     3|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+--------------------+------+
+|      |Instance |Module              |Cells |
++------+---------+--------------------+------+
+|1     |top      |                    |    76|
+|2     |  inst   |StreamingFIFO_rtl_3 |    76|
+|3     |    fifo |fifo                |    76|
++------+---------+--------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2692.512 ; gain = 971.711 ; free physical = 155 ; free virtual = 1292
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2692.512 ; gain = 971.711 ; free physical = 164 ; free virtual = 1288
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2695.480 ; gain = 971.711 ; free physical = 162 ; free virtual = 1290
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2705.387 ; gain = 0.000 ; free physical = 249 ; free virtual = 1282
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2846.969 ; gain = 0.000 ; free physical = 311 ; free virtual = 1448
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: c182bc48
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+89 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:16 . Memory (MB): peak = 2850.938 ; gain = 1130.137 ; free physical = 195 ; free virtual = 1423
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1659.604; main = 1659.604; forked = 201.834
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3546.695; main = 2850.941; forked = 1029.992
+INFO: [Coretcl 2-1174] Renamed 2 cell refs.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2938.980 ; gain = 0.000 ; free physical = 156 ; free virtual = 1448
+INFO: [Common 17-1381] The checkpoint '/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_StreamingFIFO_rtl_3_0_synth_1/finn_design_StreamingFIFO_rtl_3_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file finn_design_StreamingFIFO_rtl_3_0_utilization_synth.rpt -pb finn_design_StreamingFIFO_rtl_3_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 20 18:34:14 2026...

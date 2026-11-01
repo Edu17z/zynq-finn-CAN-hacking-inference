@@ -1,0 +1,573 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 09-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Oct 20 18:34:45 2026
+# Process ID         : 3282
+# Current directory  : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_Thresholding_rtl_0_0_synth_1
+# Command line       : vivado -log finn_design_Thresholding_rtl_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source finn_design_Thresholding_rtl_0_0.tcl
+# Log file           : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_Thresholding_rtl_0_0_synth_1/finn_design_Thresholding_rtl_0_0.vds
+# Journal file       : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_Thresholding_rtl_0_0_synth_1/vivado.jou
+# Running On         : finn_dev_edu17z
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 5800H with Radeon Graphics
+# CPU Frequency      : 4123.089 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14481 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 23071 MB
+# Available Virtual  : 3203 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source finn_design_Thresholding_rtl_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn/finn-rtllib/memstream'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_0_okswhrsk'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_1_usvmupyi'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_MVAU_hls_0_sy5xwibu/project_MVAU_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_2_ussisfjc'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_MVAU_rtl_0_yphs7hdv'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_3_7y6l9393'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_ElementwiseMul_hls_0_qjyd50of/project_ElementwiseMul_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_4_2vk5jzyn'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_ElementwiseAdd_hls_0_zw0ys6s3/project_ElementwiseAdd_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_5_01x0fyzn'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/2026.1/data/ip'.
+Command: synth_design -top finn_design_Thresholding_rtl_0_0 -part xc7z010clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3361
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2231.680 ; gain = 512.883 ; free physical = 191 ; free virtual = 871
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6901] identifier 'snk_re' is used before its declaration [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/axilite.sv:112]
+INFO: [Synth 8-6157] synthesizing module 'finn_design_Thresholding_rtl_0_0' [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.gen/sources_1/bd/finn_design/ip/finn_design_Thresholding_rtl_0_0/synth/finn_design_Thresholding_rtl_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'Thresholding_rtl_0' [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/Thresholding_rtl_0.v:35]
+	Parameter WI bound to: 32 - type: integer 
+	Parameter WT bound to: 32 - type: integer 
+	Parameter N bound to: 255 - type: integer 
+	Parameter C bound to: 1 - type: integer 
+	Parameter PE bound to: 1 - type: integer 
+	Parameter SIGNED bound to: 1 - type: integer 
+	Parameter FPARG bound to: 1 - type: integer 
+	Parameter BIAS bound to: -128 - type: integer 
+	Parameter SETS bound to: 1 - type: integer 
+	Parameter THRESHOLDS_PATH bound to: /home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_ - type: string 
+	Parameter USE_AXILITE bound to: 0 - type: integer 
+	Parameter DEPTH_TRIGGER_URAM bound to: 0 - type: integer 
+	Parameter DEPTH_TRIGGER_BRAM bound to: 0 - type: integer 
+	Parameter DEEP_PIPELINE bound to: 1 - type: integer 
+	Parameter O_BITS bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'thresholding_axi' [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:41]
+	Parameter WI bound to: 32 - type: integer 
+	Parameter WT bound to: 32 - type: integer 
+	Parameter N bound to: 255 - type: integer 
+	Parameter C bound to: 1 - type: integer 
+	Parameter PE bound to: 1 - type: integer 
+	Parameter SIGNED bound to: 1 - type: integer 
+	Parameter FPARG bound to: 1 - type: integer 
+	Parameter BIAS bound to: -128 - type: integer 
+	Parameter SETS bound to: 1 - type: integer 
+	Parameter THRESHOLDS_PATH bound to: /home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_ - type: string 
+	Parameter USE_AXILITE bound to: 0 - type: integer 
+	Parameter DEPTH_TRIGGER_URAM bound to: 0 - type: integer 
+	Parameter DEPTH_TRIGGER_BRAM bound to: 0 - type: integer 
+	Parameter DEEP_PIPELINE bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'thresholding' [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:54]
+	Parameter K bound to: 32 - type: integer 
+	Parameter N bound to: 255 - type: integer 
+	Parameter C bound to: 1 - type: integer 
+	Parameter PE bound to: 1 - type: integer 
+	Parameter SIGNED bound to: 1 - type: integer 
+	Parameter FPARG bound to: 1 - type: integer 
+	Parameter BIAS bound to: -128 - type: integer 
+	Parameter SETS bound to: 1 - type: integer 
+	Parameter THRESHOLDS_PATH bound to: /home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_ - type: string 
+	Parameter USE_CONFIG bound to: 0 - type: integer 
+	Parameter DEPTH_TRIGGER_URAM bound to: 0 - type: integer 
+	Parameter DEPTH_TRIGGER_BRAM bound to: 0 - type: integer 
+	Parameter DEEP_PIPELINE bound to: 1 - type: integer 
+INFO: [Synth 8-3876] $readmem data file '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_threshs_0_0.dat' is read successfully [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:237]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[0].genPE[0].blkThresh.Threshs[0]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-226] default block is never used [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[0].genPE[0].Thresh' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:231]
+INFO: [Synth 8-3876] $readmem data file '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_threshs_0_1.dat' is read successfully [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:237]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[1].genPE[0].blkThresh.Threshs[0]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[1].genPE[0].blkThresh.Threshs[1]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-226] default block is never used [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[1].genPE[0].Thresh' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:231]
+INFO: [Synth 8-3876] $readmem data file '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_threshs_0_2.dat' is read successfully [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:237]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[2].genPE[0].blkThresh.Threshs[0]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[2].genPE[0].blkThresh.Threshs[1]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[2].genPE[0].blkThresh.Threshs[2]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[2].genPE[0].blkThresh.Threshs[3]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-226] default block is never used [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[2].genPE[0].Thresh' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:231]
+INFO: [Synth 8-3876] $readmem data file '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_threshs_0_3.dat' is read successfully [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:237]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].blkThresh.Threshs[0]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].blkThresh.Threshs[1]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].blkThresh.Threshs[2]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].blkThresh.Threshs[3]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].blkThresh.Threshs[4]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].blkThresh.Threshs[5]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].blkThresh.Threshs[6]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].blkThresh.Threshs[7]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-226] default block is never used [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[3].genPE[0].Thresh' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:231]
+INFO: [Synth 8-3876] $readmem data file '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_threshs_0_4.dat' is read successfully [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:237]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[0]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[1]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[2]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[3]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[4]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[5]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[6]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[7]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[8]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[9]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[10]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[11]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[12]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[13]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[14]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].blkThresh.Threshs[15]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-226] default block is never used [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[4].genPE[0].Thresh' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:231]
+INFO: [Synth 8-3876] $readmem data file '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_threshs_0_5.dat' is read successfully [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:237]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[0]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[1]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[2]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[3]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[4]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[5]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[6]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[7]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[8]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[9]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[10]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[11]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[12]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[13]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[14]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[15]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[16]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[17]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[18]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[19]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[20]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[21]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[22]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[23]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[24]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[25]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[26]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[27]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[28]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[29]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[30]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].blkThresh.Threshs[31]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-226] default block is never used [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[5].genPE[0].Thresh' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:231]
+INFO: [Synth 8-3876] $readmem data file '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_threshs_0_6.dat' is read successfully [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:237]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[0]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[1]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[2]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[3]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[4]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[5]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[6]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[7]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[8]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[9]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[10]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[11]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[12]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[13]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[14]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[15]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[16]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[17]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[18]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[19]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[20]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[21]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[22]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[23]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[24]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[25]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[26]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[27]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[28]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[29]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+WARNING: [Synth 8-7186] Applying attribute ram_style = "auto" is ignored, object 'genStages[6].genPE[0].blkThresh.Threshs[30]' is not inferred as ram due to incorrect usage [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:235]
+INFO: [Common 17-14] Message 'Synth 8-7186' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-226] default block is never used [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-3876] $readmem data file '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe/Thresholding_rtl_0_threshs_0_7.dat' is read successfully [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:237]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-226] default block is never used [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:299]
+INFO: [Synth 8-6155] done synthesizing module 'thresholding' (0#1) [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'thresholding_axi' (0#1) [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:41]
+INFO: [Synth 8-6155] done synthesizing module 'Thresholding_rtl_0' (0#1) [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/Thresholding_rtl_0.v:35]
+INFO: [Synth 8-6155] done synthesizing module 'finn_design_Thresholding_rtl_0_0' (0#1) [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.gen/sources_1/bd/finn_design/ip/finn_design_Thresholding_rtl_0_0/synth/finn_design_Thresholding_rtl_0_0.v:53]
+WARNING: [Synth 8-6014] Unused sequential element genStages[1].genPE[0].Scope_reg was removed.  [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:276]
+WARNING: [Synth 8-6014] Unused sequential element genStages[2].genPE[0].Scope_reg was removed.  [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:276]
+WARNING: [Synth 8-6014] Unused sequential element genStages[3].genPE[0].Scope_reg was removed.  [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:276]
+WARNING: [Synth 8-6014] Unused sequential element genStages[4].genPE[0].Scope_reg was removed.  [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:276]
+WARNING: [Synth 8-6014] Unused sequential element genStages[5].genPE[0].Scope_reg was removed.  [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:276]
+WARNING: [Synth 8-6014] Unused sequential element genStages[6].genPE[0].Scope_reg was removed.  [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:276]
+WARNING: [Synth 8-6014] Unused sequential element genStages[7].genPE[0].Scope_reg was removed.  [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:276]
+WARNING: [Synth 8-3848] Net s_axilite_AWREADY in module/entity thresholding_axi does not have driver. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:79]
+WARNING: [Synth 8-3848] Net s_axilite_WREADY in module/entity thresholding_axi does not have driver. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:83]
+WARNING: [Synth 8-3848] Net s_axilite_BVALID in module/entity thresholding_axi does not have driver. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:87]
+WARNING: [Synth 8-3848] Net s_axilite_BRESP in module/entity thresholding_axi does not have driver. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:89]
+WARNING: [Synth 8-3848] Net s_axilite_ARREADY in module/entity thresholding_axi does not have driver. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:93]
+WARNING: [Synth 8-3848] Net s_axilite_RVALID in module/entity thresholding_axi does not have driver. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:96]
+WARNING: [Synth 8-3848] Net s_axilite_RDATA in module/entity thresholding_axi does not have driver. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:98]
+WARNING: [Synth 8-3848] Net s_axilite_RRESP in module/entity thresholding_axi does not have driver. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding_axi.sv:99]
+INFO: [Synth 8-7129] Port cfg_en in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_we in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[31] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[30] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[29] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[28] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[27] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[26] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[25] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[24] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[23] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[22] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[21] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[20] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[19] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[18] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[17] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[16] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[15] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[14] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[13] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[12] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[11] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[10] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[9] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[8] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[7] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[6] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[5] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[4] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[3] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[2] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[1] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port cfg_d[0] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port iset[0] in module thresholding is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWREADY in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WREADY in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_BVALID in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_BRESP[1] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_BRESP[0] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_ARREADY in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RVALID in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[31] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[30] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[29] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[28] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[27] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[26] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[25] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[24] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[23] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[22] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[21] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[20] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[19] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[18] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[17] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[16] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[15] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[14] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[13] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[12] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[11] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[10] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[9] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[8] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[7] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[6] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[5] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[4] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[3] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[2] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[1] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RDATA[0] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RRESP[1] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_RRESP[0] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWVALID in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[9] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[8] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[7] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[6] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[5] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[4] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[3] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[2] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[1] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_AWADDR[0] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WVALID in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[31] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[30] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[29] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[28] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[27] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[26] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[25] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[24] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[23] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[22] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[21] in module thresholding_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axilite_WDATA[20] in module thresholding_axi is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:01:05 . Memory (MB): peak = 2321.617 ; gain = 602.820 ; free physical = 1198 ; free virtual = 8217
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:01:05 . Memory (MB): peak = 2330.523 ; gain = 611.727 ; free physical = 892 ; free virtual = 8134
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:01:05 . Memory (MB): peak = 2330.523 ; gain = 611.727 ; free physical = 892 ; free virtual = 8137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:01:06 . Memory (MB): peak = 2355.445 ; gain = 636.648 ; free physical = 1008 ; free virtual = 8319
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 20    
+	               29 Bit    Registers := 2     
+	               28 Bit    Registers := 1     
+	                8 Bit    Registers := 17    
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 3     
+	                1 Bit    Registers := 26    
++---ROMs : 
+	                    ROMs := 2     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 9     
+	   4 Input   32 Bit        Muxes := 1     
+	   8 Input   32 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 4     
+	   4 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3936] Found unconnected internal register 'genStages[0].genPE[0].P_reg[ptr]' and it is trimmed from '8' to '7' bits. [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/ip/verilog/rtl_ops/Thresholding_rtl_0/thresholding.sv:274]
+INFO: [Synth 8-3917] design finn_design_Thresholding_rtl_0_0 has port in1_V_TREADY driven by constant 0
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:01:10 . Memory (MB): peak = 2517.516 ; gain = 798.719 ; free physical = 244 ; free virtual = 8177
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-------------+--------------------------------------------+---------------+----------------+
+|Module Name  | RTL Object                                 | Depth x Width | Implemented As | 
++-------------+--------------------------------------------+---------------+----------------+
+|thresholding | genStages[5].genPE[0].blkThresh.Threshs    | 32x28         | LUT            | 
+|thresholding | genStages[5].genPE[0].blkThresh.Threshs    | 32x28         | LUT            | 
+|thresholding | p_1_out                                    | 64x29         | Block RAM      | 
+|thresholding | genStages[6].genPE[0].Pf_reg[ptr]_rep_bsel | 128x29        | Block RAM      | 
++-------------+--------------------------------------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:01:10 . Memory (MB): peak = 2517.516 ; gain = 798.719 ; free physical = 173 ; free virtual = 8100
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:11 ; elapsed = 00:01:11 . Memory (MB): peak = 2525.523 ; gain = 806.727 ; free physical = 242 ; free virtual = 8043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2703.336 ; gain = 984.539 ; free physical = 323 ; free virtual = 6537
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2703.336 ; gain = 984.539 ; free physical = 320 ; free virtual = 6536
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2703.336 ; gain = 984.539 ; free physical = 316 ; free virtual = 6533
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2703.336 ; gain = 984.539 ; free physical = 314 ; free virtual = 6531
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2706.305 ; gain = 987.508 ; free physical = 310 ; free virtual = 6529
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2706.305 ; gain = 987.508 ; free physical = 309 ; free virtual = 6528
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++---------------------------------+-----------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name                      | RTL Name                                            | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++---------------------------------+-----------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|finn_design_Thresholding_rtl_0_0 | inst/core/impl/genStages[7].genPE[0].Pf_reg[ptr][7] | 3      | 7     | NO           | NO                 | YES               | 7      | 0       | 
++---------------------------------+-----------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+
+Dynamic Shift Register Report:
++------------+---------------------------------+--------+------------+--------+---------+--------+--------+--------+
+|Module Name | RTL Name                        | Length | Data Width | SRL16E | SRLC32E | Mux F7 | Mux F8 | Mux F9 | 
++------------+---------------------------------+--------+------------+--------+---------+--------+--------+--------+
+|dsrl        | blkStreamOutput.ADat_reg[17][0] | 8      | 8          | 0      | 8       | 0      | 0      | 0      | 
++------------+---------------------------------+--------+------------+--------+---------+--------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    53|
+|2     |LUT1     |     9|
+|3     |LUT2     |    52|
+|4     |LUT3     |    77|
+|5     |LUT4     |   188|
+|6     |LUT5     |    49|
+|7     |LUT6     |    49|
+|8     |RAMB18E1 |     2|
+|9     |SRL16E   |     7|
+|10    |SRLC32E  |     8|
+|11    |FDRE     |   654|
+|12    |FDSE     |     8|
++------+---------+------+
+
+Report Instance Areas: 
++------+-----------+-------------------+------+
+|      |Instance   |Module             |Cells |
++------+-----------+-------------------+------+
+|1     |top        |                   |  1156|
+|2     |  inst     |Thresholding_rtl_0 |  1156|
+|3     |    core   |thresholding_axi   |  1156|
+|4     |      impl |thresholding       |  1156|
++------+-----------+-------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2706.305 ; gain = 987.508 ; free physical = 309 ; free virtual = 6529
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 280 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2706.305 ; gain = 987.508 ; free physical = 295 ; free virtual = 6521
+Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:01:15 . Memory (MB): peak = 2706.312 ; gain = 987.508 ; free physical = 295 ; free virtual = 6521
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2717.211 ; gain = 0.000 ; free physical = 212 ; free virtual = 6461
+INFO: [Netlist 29-17] Analyzing 55 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'finn_design_Thresholding_rtl_0_0' is not ideal for floorplanning, since the cellview 'thresholding' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2858.793 ; gain = 0.000 ; free physical = 253 ; free virtual = 5705
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: dbad59fb
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+162 Infos, 118 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:01:19 . Memory (MB): peak = 2861.762 ; gain = 1142.965 ; free physical = 242 ; free virtual = 5394
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1486.007; main = 1486.007; forked = 156.257
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3578.520; main = 2861.766; forked = 1029.992
+INFO: [Coretcl 2-1174] Renamed 3 cell refs.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2949.805 ; gain = 0.000 ; free physical = 162 ; free virtual = 4760
+INFO: [Common 17-1381] The checkpoint '/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_Thresholding_rtl_0_0_synth_1/finn_design_Thresholding_rtl_0_0.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2949.805 ; gain = 88.043 ; free physical = 163 ; free virtual = 4767
+INFO: [Vivado 12-24828] Executing command : report_utilization -file finn_design_Thresholding_rtl_0_0_utilization_synth.rpt -pb finn_design_Thresholding_rtl_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 20 18:36:16 2026...

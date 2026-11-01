@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Oct 20 18:33:15 2026
+# Process ID         : 1631
+# Current directory  : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_sim_ctrl_0_0_synth_1
+# Command line       : vivado -log finn_design_sim_ctrl_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source finn_design_sim_ctrl_0_0.tcl
+# Log file           : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_sim_ctrl_0_0_synth_1/finn_design_sim_ctrl_0_0.vds
+# Journal file       : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_sim_ctrl_0_0_synth_1/vivado.jou
+# Running On         : finn_dev_edu17z
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 5800H with Radeon Graphics
+# CPU Frequency      : 4117.457 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14481 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 23071 MB
+# Available Virtual  : 9004 MB
+#-----------------------------------------------------------
+source finn_design_sim_ctrl_0_0.tcl -notrace

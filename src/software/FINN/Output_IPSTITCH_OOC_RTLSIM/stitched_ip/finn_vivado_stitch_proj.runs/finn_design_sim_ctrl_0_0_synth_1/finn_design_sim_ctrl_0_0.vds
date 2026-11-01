@@ -1,0 +1,210 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 09-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Oct 20 18:33:15 2026
+# Process ID         : 1631
+# Current directory  : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_sim_ctrl_0_0_synth_1
+# Command line       : vivado -log finn_design_sim_ctrl_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source finn_design_sim_ctrl_0_0.tcl
+# Log file           : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_sim_ctrl_0_0_synth_1/finn_design_sim_ctrl_0_0.vds
+# Journal file       : /home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_sim_ctrl_0_0_synth_1/vivado.jou
+# Running On         : finn_dev_edu17z
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : AMD Ryzen 7 5800H with Radeon Graphics
+# CPU Frequency      : 4117.457 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14481 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 23071 MB
+# Available Virtual  : 9004 MB
+#-----------------------------------------------------------
+INFO: [Common 17-1239] XILINX_LOCAL_USER_DATA is set to 'no'.
+source finn_design_sim_ctrl_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn/finn-rtllib/memstream'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_0_okswhrsk'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_Thresholding_rtl_0_6nbnxjxe'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_1_usvmupyi'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_MVAU_hls_0_sy5xwibu/project_MVAU_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_2_ussisfjc'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_MVAU_rtl_0_yphs7hdv'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_3_7y6l9393'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_ElementwiseMul_hls_0_qjyd50of/project_ElementwiseMul_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_4_2vk5jzyn'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_ElementwiseAdd_hls_0_zw0ys6s3/project_ElementwiseAdd_hls_0/sol1/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/edu17z/finn_build_dir/code_gen_ipgen_StreamingFIFO_rtl_5_01x0fyzn'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/2026.1/data/ip'.
+Command: synth_design -top finn_design_sim_ctrl_0_0 -part xc7z010clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1829
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2231.879 ; gain = 511.047 ; free physical = 187 ; free virtual = 3602
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'finn_design_sim_ctrl_0_0' [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.gen/sources_1/bd/finn_design/ip/finn_design_sim_ctrl_0_0/synth/finn_design_sim_ctrl_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'sim_ctrl' [/home/edu17z/finn/finn-rtllib/sim/hdl/sim_ctrl.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'sim_ctrl' (0#1) [/home/edu17z/finn/finn-rtllib/sim/hdl/sim_ctrl.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'finn_design_sim_ctrl_0_0' (0#1) [/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.gen/sources_1/bd/finn_design/ip/finn_design_sim_ctrl_0_0/synth/finn_design_sim_ctrl_0_0.v:53]
+INFO: [Synth 8-7129] Port ap_clk in module sim_ctrl is either unconnected or has no load
+INFO: [Synth 8-7129] Port sim_finish in module sim_ctrl is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2316.848 ; gain = 596.016 ; free physical = 227 ; free virtual = 3078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2325.754 ; gain = 604.922 ; free physical = 162 ; free virtual = 3018
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2325.754 ; gain = 604.922 ; free physical = 161 ; free virtual = 3010
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2334.660 ; gain = 613.828 ; free physical = 161 ; free virtual = 3017
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3330] design finn_design_sim_ctrl_0_0 has an empty top module
+INFO: [Synth 8-3917] design finn_design_sim_ctrl_0_0 has port sim_ctrl_out driven by constant 0
+INFO: [Synth 8-7129] Port ap_clk in module finn_design_sim_ctrl_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port sim_finish in module finn_design_sim_ctrl_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2441.598 ; gain = 720.766 ; free physical = 156 ; free virtual = 2236
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2465.410 ; gain = 744.578 ; free physical = 181 ; free virtual = 2216
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2465.410 ; gain = 744.578 ; free physical = 175 ; free virtual = 2210
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2671.223 ; gain = 950.391 ; free physical = 183 ; free virtual = 1424
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2671.223 ; gain = 950.391 ; free physical = 184 ; free virtual = 1426
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2671.223 ; gain = 950.391 ; free physical = 184 ; free virtual = 1422
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2671.223 ; gain = 950.391 ; free physical = 185 ; free virtual = 1423
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2671.223 ; gain = 950.391 ; free physical = 187 ; free virtual = 1426
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2671.223 ; gain = 950.391 ; free physical = 189 ; free virtual = 1427
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++-+-----+------+
+| |Cell |Count |
++-+-----+------+
++-+-----+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |     0|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2671.223 ; gain = 950.391 ; free physical = 188 ; free virtual = 1427
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2671.223 ; gain = 950.391 ; free physical = 202 ; free virtual = 1433
+Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2674.191 ; gain = 950.391 ; free physical = 204 ; free virtual = 1434
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2681.129 ; gain = 0.000 ; free physical = 175 ; free virtual = 1406
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2787.691 ; gain = 0.000 ; free physical = 215 ; free virtual = 1463
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: dccc40c1
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+34 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2794.664 ; gain = 1073.832 ; free physical = 233 ; free virtual = 1572
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1556.038; main = 1556.038; forked = 197.533
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3446.594; main = 2794.633; forked = 1029.992
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Common 17-1381] The checkpoint '/home/edu17z/finn_build_dir/vivado_stitch_proj_82yrdmge/finn_vivado_stitch_proj.runs/finn_design_sim_ctrl_0_0_synth_1/finn_design_sim_ctrl_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file finn_design_sim_ctrl_0_0_utilization_synth.rpt -pb finn_design_sim_ctrl_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 20 18:33:43 2026...

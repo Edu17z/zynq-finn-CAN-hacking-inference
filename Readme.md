@@ -1,32 +1,46 @@
 # FPGA Acceleration of Quantized Neural Networks for Remaining Useful Life Prediction under Real-Time Constraints
 
-This repository is a project that implements a newly developed FPGA project flow. It basically consists of prototyping a quantized neural network on an FPGA board. This implementation can be justified for the FPGAs paralelism, and the efficency of an inference in a dedicated hardware.
-To this project, the dataset used is a well known NASA dataset called CMAPSS. Further explanation about what type of data it contains will be explained below.
+This repository contains a project that implements an end-to-end FPGA deployment workflow. It consists of prototyping a Quantized Neural Network (QNN) on an FPGA board. This implementation is justified by the inherent parallelism of FPGAs and the energy and latency efficiency of performing inference on dedicated hardware.
+For this project, the dataset used is the well-known NASA dataset called C-MAPSS. Further explanation about the type of data it contains is provided below.
 
 ## Project Flow
 
-The researched steps to this project flow found by the group were:
-- Choosing a appropriate dataset;
-- Creating a Neural Network and training it according to the chosen dataset;
+The workflow steps researched and implemented by the group are:
+- Choosing an appropriate dataset;
+- Creating a Neural Network and training it on the chosen dataset;
 - Quantizing the Neural Network using Brevitas;
-- Exporting the Neural Network as a .onnx with Brevitas;
+- Exporting the Quantized Neural Network to the `.onnx` (QONNX) format with Brevitas;
+- Using FINN to transform the QNN model into a Vivado IP block;
+- Creating a block design architecture in Vivado, integrating the generated IP, the Zynq Processing System (PS), and an AXI interconnect linking them all;
 - *(COMPLETE LATER)*
 
 ## Dataset
 
-The dataset used is the CMAPSS. This dataset contains data analyzing turbofan motors failures. It measures how many remainig useful cycles (RUL - Remaining Useful Life) the analyzed motor still has. The dataset consists of 24 *(or 25/26, CHECK LATER)* input columns, representing the different sensored data from the operating motor.
+The dataset used is NASA's C-MAPSS (Commercial Modular Aero-Propulsion System Simulation). This dataset contains run-to-failure simulated data of aircraft turbofan engines. It is used to predict how many remaining operational cycles (RUL - Remaining Useful Life) an analyzed engine still has before failure. The dataset consists of 26 columns in total, of which 24 are used as input features (3 operational settings and 21 sensor measurements) representing the operating conditions and sensor readings of the engine*(26 total columns / 24 input columns — confirmed from the notebook)*.
 
-The dataset is avilable only in .txt format, so the conversion for .csv was required for easier data manipulation with pandas.
-The .zip file contains separate files for the training dataset, test datasets and the results dataset. 
-*(TALK ABOUT THE TRAING, TEST, AND RESULTS DATASET. INCLUDE IMAGES OF HOW TO DETECT THE FAILURES IN THE ARTICLE)*
+The dataset is originally available only in space-separated `.txt` format, so converting it to `.csv` made data manipulation with `pandas` more convenient.
+The `.zip` archive contains separate files for the training datasets, test datasets, and ground-truth RUL results.
+*(TALK ABOUT THE TRAINING, TEST, AND RESULTS DATASETS. INCLUDE IMAGES OF HOW TO DETECT THE FAILURES IN THE ARTICLE)*
 
 ## Quantized Neural Network (QNN)
+A Quantized Neural Network (QNN) consists of a Deep Neural Network (DNN) whose inputs, weights, and activations are represented using a reduced, fixed number of bits instead of standard 32-bit floating-point numbers. This makes the neural network lighter, faster, and much more suitable for edge devices, since it requires significantly less memory and computational logic. Because quantization can reduce inference accuracy, its design comes down to a trade-off between hardware performance and model accuracy.
+
+To perform Quantization-Aware Training (QAT), the Brevitas framework was used. This framework was chosen because it is directly recommended by the FINN documentation. Quantizing the neural network consisted of replacing standard PyTorch layers with their quantized counterparts provided by Brevitas and constraining the bit-width of the inputs, weights, and activations.
+This process is essential because it drastically reduces the model size and arithmetic complexity, making it suitable for an FPGA board by consuming fewer hardware resources (LUTs, BRAMs, and DSPs) and enabling faster inference at the edge.
 
 ## FINN
+The FINN compiler is a Python-based framework developed by Xilinx Research Labs used to convert a quantized ONNX (QONNX) file into a custom Vivado IP block. It uses a build configuration object that defines how the hardware is generated, allowing the user to specify options such as the target FPGA board, target throughput (inferences per second), folding factors, and more.
+This tool makes the process of converting a neural network model into synthesizable RTL/HLS code faster and fully automated.
 
 ## FPGA Prototyping
+Prototyping on the FPGA board consists of selecting and connecting the appropriate IP cores to construct a System-on-Chip (SoC) capable of running inferences with the developed neural network.
+The architecture developed in this project integrates the Zynq Processing System (PS), the custom IP core generated by FINN in the Programmable Logic (PL), and an AXI interconnect bus.
+- The Zynq processor (PS) is responsible for collecting the input data and sending it over the AXI bus.
+- The AXI interconnect transfers the data from the processor to the neural network accelerator in the PL.
+- The FINN-generated IP performs the inference on the incoming data stream.
+- Finally, the inference result is sent back over the AXI bus to the Zynq processor.
 
-## Infering Data
+## Inferring Data
 
 ## Previous Works
 

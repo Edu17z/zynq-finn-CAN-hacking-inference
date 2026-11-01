@@ -1,0 +1,26 @@
+{
+  "MVAU_hls_0": {
+    "BRAM_18K": "255",
+    "FF": "6445",
+    "LUT": "13485",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "ElementwiseMul_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "186",
+    "LUT": "406",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "3"
+  },
+  "ElementwiseAdd_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "277",
+    "LUT": "458",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "2"
+  }
+}
