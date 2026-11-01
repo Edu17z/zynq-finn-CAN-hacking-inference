@@ -14,6 +14,14 @@ The workflow steps researched and implemented by the group are:
 - Creating a block design architecture in Vivado, integrating the generated IP, the Zynq Processing System (PS), and an AXI interconnect linking them all;
 - *(COMPLETE LATER)*
 
+<p align="center">
+  <kbd>
+    <img src="assets/FPGA_Accelerator_diagram.drawio(1).png" alt="Simplified overview of the project workflow" />
+  </kbd>
+  <br>
+  <em>Simplified overview of the project workflow steps.</em>
+</p>
+
 ## Dataset
 
 The dataset used is NASA's C-MAPSS (Commercial Modular Aero-Propulsion System Simulation). This dataset contains run-to-failure simulated data of aircraft turbofan engines. It is used to predict how many remaining operational cycles (RUL - Remaining Useful Life) an analyzed engine still has before failure. The dataset consists of 26 columns in total, of which 24 are used as input features (3 operational settings and 21 sensor measurements) representing the operating conditions and sensor readings of the engine*(26 total columns / 24 input columns — confirmed from the notebook)*.
