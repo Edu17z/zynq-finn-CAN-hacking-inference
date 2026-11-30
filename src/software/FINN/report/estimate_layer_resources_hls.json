@@ -1,0 +1,50 @@
+{
+  "MVAU_hls_0": {
+    "BRAM_18K": "3",
+    "FF": "598",
+    "LUT": "842",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "MVAU_hls_1": {
+    "BRAM_18K": "0",
+    "FF": "852",
+    "LUT": "960",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "MVAU_hls_2": {
+    "BRAM_18K": "0",
+    "FF": "519",
+    "LUT": "1260",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "MVAU_hls_3": {
+    "BRAM_18K": "0",
+    "FF": "387",
+    "LUT": "848",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "MVAU_hls_4": {
+    "BRAM_18K": "0",
+    "FF": "209",
+    "LUT": "625",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  },
+  "LabelSelect_hls_0": {
+    "BRAM_18K": "0",
+    "FF": "35",
+    "LUT": "180",
+    "DSP48E": 0,
+    "URAM": "0",
+    "DSP": "0"
+  }
+}

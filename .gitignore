@@ -1,0 +1,60 @@
+# Dataset (download it yourself, see README)
+data/
+Dataset/
+
+# Editor / OS lock and temp files
+.~lock.*
+~$*
+.ipynb_checkpoints/
+__pycache__/
+
+# Exported models
+*.onnx
+
+# FINN build outputs (heavy, regenerable).
+# The JSON reports in src/software/FINN/report/ are kept on purpose.
+src/software/FINN/stitched_ip/
+src/software/FINN/intermediate_models/
+src/software/FINN/build_dataflow.log
+src/software/FINN/time_per_step.json
+src/software/FINN/*_report.*
+src/software/FINN/auto_folding_config.json
+src/software/FINN/template_specialize_layers_config.json
+src/software/FINN/driver/
+src/software/FINN/deploy/
+src/software/FINN/*.dcp
+src/software/FINN/output_*/
+
+# Vivado generated files
+*.jou
+*.backup.log
+vivado*.log
+vivado*.jou
+*.dcp
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.gen/
+*.str
+*.xpr
+*.bit
+*.bin
+*.ltx
+*.xsa
+*.hwdef
+
+# Vitis / SDK generated files
+.metadata/
+.sdk/
+.analytics
+*.elf
+*.map
+**/Debug/
+**/Release/
+RemoteSystemsTempFiles/
+*.launch
+_ide/
+export/

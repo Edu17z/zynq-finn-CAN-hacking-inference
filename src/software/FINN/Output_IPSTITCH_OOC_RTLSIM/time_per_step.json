@@ -1,8 +1,0 @@
-{
-  "phase_prepare_model": 0.04750227928161621,
-  "phase_optimize_model": 0.21228337287902832,
-  "phase_convert_to_hardware": 0.019389629364013672,
-  "phase_optimize_hardware": 354.14490246772766,
-  "phase_build_hardware": 0.20731520652770996,
-  "phase_generate_outputs": 409.40819358825684
-}

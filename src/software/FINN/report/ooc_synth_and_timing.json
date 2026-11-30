@@ -1,0 +1,14 @@
+{
+  "LUT": 2470,
+  "FF": 3137,
+  "DSP": 0,
+  "BRAM_36K": 4,
+  "BRAM_18K": 6,
+  "SRL": 71,
+  "WNS": 1.44,
+  "total_power_W": 0.12,
+  "clk_period_ns": 10.0,
+  "vivado_version": "2026.1",
+  "fmax_mhz": 116.82242990654206,
+  "estimated_throughput_fps": 14260.550525700934
+}

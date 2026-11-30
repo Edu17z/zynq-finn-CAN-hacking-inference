@@ -1,0 +1,49 @@
+{
+  "StreamingFIFO_rtl_0": {},
+  "Thresholding_rtl_0": {},
+  "StreamingFIFO_rtl_1": {},
+  "StreamingDataWidthConverter_rtl_0": {},
+  "StreamingFIFO_rtl_2": {},
+  "MVAU_hls_0": {
+    "op_mac_2bx8b": 10240,
+    "param_weight_2b": 10240,
+    "param_threshold_14b": 256
+  },
+  "StreamingFIFO_rtl_3": {},
+  "StreamingDataWidthConverter_rtl_1": {},
+  "StreamingFIFO_rtl_4": {},
+  "MVAU_hls_1": {
+    "op_mac_2bx2b": 32768,
+    "param_weight_2b": 32768,
+    "param_threshold_10b": 128
+  },
+  "StreamingFIFO_rtl_5": {},
+  "MVAU_hls_2": {
+    "op_mac_2bx2b": 8192,
+    "param_weight_2b": 8192,
+    "param_threshold_9b": 64
+  },
+  "StreamingFIFO_rtl_6": {},
+  "MVAU_hls_3": {
+    "op_mac_2bx2b": 2048,
+    "param_weight_2b": 2048,
+    "param_threshold_8b": 32
+  },
+  "StreamingFIFO_rtl_7": {},
+  "MVAU_hls_4": {
+    "op_mac_2bx2b": 160,
+    "param_weight_2b": 160
+  },
+  "StreamingFIFO_rtl_8": {},
+  "LabelSelect_hls_0": {},
+  "StreamingFIFO_rtl_9": {},
+  "total": {
+    "op_mac_2bx8b": 10240.0,
+    "param_weight_2b": 53408.0,
+    "param_threshold_14b": 256.0,
+    "op_mac_2bx2b": 43168.0,
+    "param_threshold_10b": 128.0,
+    "param_threshold_9b": 64.0,
+    "param_threshold_8b": 32.0
+  }
+}
