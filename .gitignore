@@ -44,6 +44,7 @@ vivado*.jou
 *.bin
 *.ltx
 *.xsa
+!src/hardware/CAN_wrapper.xsa
 *.hwdef
 
 # Vitis / SDK generated files
