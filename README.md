@@ -10,30 +10,6 @@ The network is the MLP from Khandelwal & Shreejith, reproduced on a smaller boar
   <img src="assets/workflow_can_ids.png" alt="Workflow: Dataset, QNN, FINN, SoC" width="650" />
 </p>
 
-## Key Results
-
-| Stage | Result |
-|---|---|
-| Test accuracy / Macro F1 (815 425 windows) | **99.56 % / 99.28 %** |
-| Target clock | 100 MHz, `xc7z010-clg400-1` |
-| OOC f<sub>max</sub> / full-SoC f<sub>max</sub> | 116.8 MHz / ≈117.0 MHz |
-| OOC resources (IP only) | 2470 LUT · 3137 FF · 7 BRAM36-eq · 0 DSP |
-| Post-implementation (full SoC) | 4817 LUT (27.37 %) · 6254 FF (17.77 %) · 9 BRAM36 (15 %) · 0 DSP, WNS +1.452 ns |
-| RTL sim latency | 23 509 cycles = 235.1 µs |
-| RTL sim throughput | 12 194 inferences/s (interval 8201 cycles) |
-| On-board (100 windows, Linux + `/dev/mem`, DMA one window at a time) | 99/100 correct · 549.3 µs/window · ≈1821 inferences/s |
-| Power (Vivado estimate, full SoC) | 1.562 W total, of which 1.402 W is the ARM PS7 and 0.045 W is dynamic PL |
-| CAN 2.0A @ 500 kbps worst case | ≈10 638 frames/s (500 000 / 47 bits, no bit stuffing) → ≈2660 windows/s with 4-frame windows |
-
-**Where it stands against CAN.** The IP alone does 12 194 inferences/s, above even the per-frame worst case. The board setup does not: sending one window per DMA transaction and polling gives 1821 inferences/s, below the ≈2660 windows/s needed by non-overlapping 4-frame windows. The hardware has headroom; the firmware transfer path is the bottleneck (see [Limitations](#limitations)).
-
-Energy per inference on the board is ≈0.86 mJ (1.562 W × 549.3 µs). That figure uses the total SoC power estimate, which is dominated by the ARM PS, so it is not an accelerator-only number. Power values are Vivado estimates, not bench measurements.
-
-<p align="center">
-  <img src="assets/microzed_board.jpg" alt="MicroZed board running the bare-metal validation" width="320" />
-  <br><em>MicroZed (Zynq-7010) during the bare-metal validation.</em>
-</p>
-
 ## System Architecture & Workflow
 
 ```
@@ -69,6 +45,30 @@ In the block design: the PS reaches the DMA control registers (AXI4-Lite) throug
 `custom_tlast_fifo` ([`src/hardware/rtl/custom_tlast_fifo.v`](src/hardware/rtl/custom_tlast_fifo.v)) is not a real FIFO despite the name. It is a combinational pass-through between the IP output and the DMA that drives `tkeep = 1` and `tlast = tvalid`. The FINN IP has no `TLAST`, and the DMA S2MM channel needs one to close a transfer, so each output byte (the class index) becomes a one-byte packet.
 
 ## Results in Detail
+
+### Summary
+
+| Stage | Result |
+|---|---|
+| Test accuracy / Macro F1 (815 425 windows) | **99.56 % / 99.28 %** |
+| Target clock | 100 MHz, `xc7z010-clg400-1` |
+| OOC f<sub>max</sub> / full-SoC f<sub>max</sub> | 116.8 MHz / ≈117.0 MHz |
+| OOC resources (IP only) | 2470 LUT · 3137 FF · 7 BRAM36-eq · 0 DSP |
+| Post-implementation (full SoC) | 4817 LUT (27.37 %) · 6254 FF (17.77 %) · 9 BRAM36 (15 %) · 0 DSP, WNS +1.452 ns |
+| RTL sim latency | 23 509 cycles = 235.1 µs |
+| RTL sim throughput | 12 194 inferences/s (interval 8201 cycles) |
+| On-board (100 windows, Linux + `/dev/mem`, DMA one window at a time) | 99/100 correct · 549.3 µs/window · ≈1821 inferences/s |
+| Power (Vivado estimate, full SoC) | 1.562 W total, of which 1.402 W is the ARM PS7 and 0.045 W is dynamic PL |
+| CAN 2.0A @ 500 kbps worst case | ≈10 638 frames/s (500 000 / 47 bits, no bit stuffing) → ≈2660 windows/s with 4-frame windows |
+
+**Where it stands against CAN.** The IP alone does 12 194 inferences/s, above even the per-frame worst case. The board setup does not: sending one window per DMA transaction and polling gives 1821 inferences/s, below the ≈2660 windows/s needed by non-overlapping 4-frame windows. The hardware has headroom; the firmware transfer path is the bottleneck.
+
+Energy per inference on the board is ≈0.86 mJ (1.562 W × 549.3 µs). That figure uses the total SoC power estimate, which is dominated by the ARM PS, so it is not an accelerator-only number. Power values are Vivado estimates, not bench measurements.
+
+<p align="center">
+  <img src="assets/microzed_board.jpg" alt="MicroZed board" width="320" />
+  <br><em>MicroZed (Zynq-7010) board.</em>
+</p>
 
 ### Classification (test set, software)
 
@@ -257,15 +257,7 @@ No Tcl is provided, so rebuild the design from the block-design figure above:
 
 ### 6. Firmware
 
-**Linux version (used for the reported results).** The board boots the factory QSPI image (jumpers JP1 1-2, JP2 1-2, JP3 2-3). The microSD card holds `design.bit.bin`, the `finn_linux` binary and `run.sh`.
-
-```
-arm-linux-gnueabihf-gcc -static -O2 -march=armv7-a -mfpu=vfpv3 -mfloat-abi=hard \
-    -o finn_linux finn_linux.c        # in src/software/Linux/, with can_samples.h next to it
-make run                              # from the host: loads the FPGA and runs the 100 inferences
-```
-
-`finn_linux.c` includes `can_samples.h`, so copy the header next to it before compiling. `run_board.py` talks to `/dev/ttyUSB*` at 115200 baud, and `make run` needs `run.sh` on the SD card (not in this repo).
+**Linux version (used for the reported results).** [`src/software/Linux/finn_linux.c`](src/software/Linux/finn_linux.c) is a static ARM Linux program that includes `can_samples.h`. The board boots the factory QSPI image (jumpers JP1 1-2, JP2 1-2, JP3 2-3) and the bitstream is loaded through `/dev/xdevcfg`, as described in [On-board validation](#on-board-validation). `run_board.py` and the `Makefile` in the same folder are host-side helpers that drive the board over the serial port (`/dev/ttyUSB*`, 115200 baud); they also depend on a `run.sh` stored on the board's SD card, which is not in this repo.
 
 **Bare-metal version (Vitis).**
 
@@ -274,35 +266,6 @@ make run                              # from the host: loads the FPGA and runs t
 3. Run it from the debugger. Output lists each sample as `FPGA = x | Expected = y`, then `MODEL ACCURACY` and the time.
 
 This version times with the ARM PMU cycle counter and assumes a 667 MHz CPU clock; change the divisor if your PS clock differs. It was built but not run on the board, since the SD boot of the FSBL failed and no JTAG was available.
-
-## Limitations
-
-- **Board throughput.** One DMA transaction per window gives 1821 inferences/s. That is below the ≈2660 windows/s needed with 4-frame windows, and far below the 10 638/s a sliding window (step of 1 frame) would need.
-- **Validation scope.** 100 sequential windows from memory, not the full test set, and no real-time replay of the original CAN timing (no HIL). No hardware-vs-PyTorch equivalence check yet.
-- **Bare-metal path untested on the board.** Results come from the Linux `/dev/mem` version; the bare-metal firmware was never booted (no JTAG, SD boot failed).
-- **One dataset.** Car-Hacking has injected attacks recorded in a controlled setup.
-- **Vivado 2026.1** is not one of the versions FINN recommends.
-- **Non-overlapping windows** can delay detection by up to 4 frames.
-- **Power** is a Vivado estimate, not a measurement.
-
-## Project Status / Roadmap
-
-- [x] Car-Hacking parsing, 4-frame windowing and block-based split
-- [x] 2-bit QAT MLP (40–256–128–64–32–5) and QONNX export
-- [x] Classification results on the full test set (99.56 % acc / 99.28 % macro F1)
-- [x] FINN build notebook: estimates, `target_fps` sweep, stitched IP, RTL sim, OOC synthesis
-- [x] Manual Vivado integration, bitstream and post-implementation reports
-- [x] On-board test of 100 windows (Linux `/dev/mem` firmware) and `can_samples.h` generator
-- [x] Bare-metal Vitis firmware (builds; not booted on the board)
-- [x] Paper and board bring-up report
-- [ ] Add the Vivado Tcl for the block design
-- [ ] Boot the bare-metal firmware (needs a JTAG cable or a working SD boot)
-- [ ] Batched or scatter-gather DMA transfers to approach the 12 194 inferences/s of the IP
-- [ ] Hardware-in-the-Loop replay with the original CAN timing, and full-test-set check on the board
-- [ ] HW vs PyTorch output equivalence at scale
-- [ ] Float baseline to quantify the quantization loss
-- [ ] Actuator that blocks or flags malicious frames
-- [ ] Other datasets (for example ROAD) and other boards
 
 ## References
 
